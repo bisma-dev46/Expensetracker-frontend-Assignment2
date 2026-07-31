@@ -7,7 +7,7 @@ Full-stack Personal Expense Tracker built with Node.js, Express, the `fs` module
 
 
 ## screenshot
-See screenshot.png in this folder for the running app.
+![Project Screenshot](screenshot.png)
 
 
 
@@ -33,15 +33,6 @@ Runs on **http://localhost:5173**.
 > Run both servers at the same time in two separate terminals.
 
 ## Completed Features
-
-**Backend**
-- Express server with dotenv, CORS, and JSON body parsing
-- MVC structure: routes / controllers / middleware / utils
-- fs-based JSON storage (`data/expenses.json`) — all fs logic isolated in `utils/fileHelper.js`
-- Custom middleware: `logger.js`, `validate.js`, `errorHandler.js` (4-param)
-- Full REST API: GET (with `category`, `search`, `minAmount`, `maxAmount` filters), GET by id, POST, PUT, DELETE
-- `GET /api/expenses/stats` — spending summary (total, by category, highest/lowest), defined before `/:id`
-- `GET /api/health` health check endpoint
 
 **Frontend**
 - React (Vite) + Tailwind CSS v3 — no plain CSS
